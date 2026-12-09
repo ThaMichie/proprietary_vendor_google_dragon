@@ -1,0 +1,16 @@
+version = 1
+
+[[annotations]]
+path = "proprietary/**"
+SPDX-FileCopyrightText = "Google LLC and its suppliers, as shipped in ryu-opm8.190605.005"
+SPDX-License-Identifier = "LicenseRef-Google-Proprietary"
+
+[[annotations]]
+path = ["Android.bp", "Android.mk", "BoardConfigVendor.mk", "dragon-vendor.mk"]
+SPDX-FileCopyrightText = "2026 The LineageOS Project"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["SOURCES.md", "REUSE.toml", "LICENSES/**"]
+SPDX-FileCopyrightText = "2026 The LineageOS Project"
+SPDX-License-Identifier = "Apache-2.0"

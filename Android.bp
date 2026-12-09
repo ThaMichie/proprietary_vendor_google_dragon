@@ -1,0 +1,13 @@
+//
+// Automatically generated file. DO NOT MODIFY
+//
+
+soong_namespace {
+}
+
+filegroup {
+    name: "dragon_stock_fw_bcmdhd",
+    srcs: [
+        "proprietary/vendor/firmware/fw_bcmdhd.bin",
+    ],
+}

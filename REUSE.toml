@@ -11,6 +11,11 @@ SPDX-FileCopyrightText = "2026 The LineageOS Project"
 SPDX-License-Identifier = "Apache-2.0"
 
 [[annotations]]
-path = ["SOURCES.md", "REUSE.toml", "LICENSES/**"]
+path = ["SOURCES.md", "REUSE.toml"]
+SPDX-FileCopyrightText = "2026 ThaMichie"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "LICENSES/**"
 SPDX-FileCopyrightText = "2026 The LineageOS Project"
 SPDX-License-Identifier = "Apache-2.0"

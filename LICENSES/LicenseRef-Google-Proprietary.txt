@@ -1,3 +1,5 @@
-The files this licence identifier covers are Google's proprietary files and its suppliers'
-firmware, as shipped in the factory image ryu-opm8.190605.005 for the Pixel C, redistributed unchanged under Google's terms for that
-image, published with it at https://developers.google.com/android/images. This repository grants no licence for them.
+The files this identifier covers are Google's proprietary files and its suppliers'
+firmware, unchanged, as shipped in the factory image ryu-opm8.190605.005 for the Pixel C
+(https://developers.google.com/android/images). This is not a licence: Google's terms
+for that image do not allow the files to be redistributed or modified, and we know of no
+other licence that does. All rights remain with their owners.

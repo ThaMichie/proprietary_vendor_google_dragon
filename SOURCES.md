@@ -1,9 +1,13 @@
 # Sources
 
-The files under `proprietary/` are Google's proprietary files and its suppliers' firmware
-for the Pixel C (dragon), as shipped in Google's image, redistributed unchanged under
-Google's terms for that image. This repository
+The files under `proprietary/` are Google's proprietary files and its suppliers'
+firmware for the Pixel C (dragon), unchanged, as shipped in Google's image. Google's
+terms for that image do not allow the files to be redistributed or modified, and we know
+of no other licence that does. All rights remain with their owners. This repository
 grants no licence for them.
+
+If you hold the rights to one of these files and want it removed, open an issue at
+https://github.com/ThaMichie/local_manifests/issues and we take it down.
 
 - Image: Google's factory image `ryu-opm8.190605.005` for ryu (Pixel C), `image-ryu-opm8.190605.005.zip`, from
   Google's official factory images page (https://developers.google.com/android/images); sha256 `528917e3837839734594f1d4c0b0623035bd0b23e45ce2dc3854d9e86b9cfa18`.
